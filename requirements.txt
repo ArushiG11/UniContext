@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]  #for running the FastAPI server.
+httpx
+chromadb
+python-multipart  #allows FastAPI to handle file uploads (e.g., PDFs).
+pydantic>=2.0  #for data validation and API request/response models.

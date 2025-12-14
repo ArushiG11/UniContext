@@ -1,0 +1,13 @@
+[
+    {
+      "course_id": "cs573-fall25",
+      "query": "What happens if my assignment is three days late?",
+      "must_contain": ["late assignments", "10%", "three days"]
+    },
+    {
+      "course_id": "cs573-fall25",
+      "query": "How much is participation worth in the final grade?",
+      "must_contain": ["Participation", "10%", "final grade"]
+    }
+  ]
+  
